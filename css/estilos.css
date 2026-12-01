@@ -357,8 +357,13 @@ main {
   gap: 2.5rem;
 }
 
-.seccion > .equipo-titulo + .equipo {
-  margin-top: 1.5rem;
+.equipo-intro {
+  margin-top: 0.75rem;
+  max-width: 60ch;
+}
+
+.seccion > .equipo-intro + .equipo {
+  margin-top: 2rem;
 }
 
 /* Tarjetas del equipo */
@@ -381,15 +386,6 @@ main {
   margin-top: 0.25rem;
 }
 
-.contacto {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 1rem;
-  padding: 0;
-  list-style: none;
-  font-family: var(--fuente-base);
-}
 
 /* ---------- Sección: Descarga ---------- */
 /* Imagen del teléfono a la izquierda, datos a la derecha */
