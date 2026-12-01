@@ -260,9 +260,17 @@ main {
 }
 
 .aplicacion-imagen {
-  max-width: 22rem;
+  max-width: 14rem;
   width: 100%;
   justify-self: center;
+}
+
+/* Igual que la captura de Escaneo: el marco del teléfono viene en la imagen */
+.aplicacion-imagen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 12px 24px rgb(28 28 38 / 0.22));
 }
 
 .funciones {
@@ -289,17 +297,12 @@ main {
   justify-self: center;
 }
 
+/* La imagen ya trae el marco del teléfono (fondo transparente) */
 .captura-telefono img {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid var(--linea);
-  background: var(--superficie);
-}
-
-.captura-telefono img {
-  border-radius: 1.5rem;
-  box-shadow: 0 10px 30px rgb(28 28 38 / 0.12);
+  filter: drop-shadow(0 12px 24px rgb(28 28 38 / 0.22));
 }
 
 .funcion-principal h3 {
