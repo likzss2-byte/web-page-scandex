@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ScanDex</title>
   <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
 
@@ -156,24 +157,19 @@
 
     <!-- ============ DESCARGA ============ -->
     <section id="descarga" class="seccion seccion-descarga">
-      <figure class="descarga-imagen">
-        <div class="marcador marcador-telefono" role="img" aria-label="Imagen pendiente: la app en un teléfono Android"><span>Imagen: la app en el teléfono</span></div>
-      </figure>
-
       <div class="descarga-contenido">
         <header>
           <h2>Descarga</h2>
           <p class="texto">Descarga el APK de ScanDex desde esta página e instálalo directamente en tu teléfono Android.</p>
         </header>
 
-        <!-- Se cambiara el href y se le tiene que agregar el atributo download -->
-        <a class="boton-descarga" href="#gracias">Descargar APK</a>
+        <a class="boton-descarga" href="apk/ScanDex.apk" download>Descargar APK</a>
 
         <!-- Datos técnicos del APK -->
         <dl class="datos">
           <div>
             <dt>Tamaño</dt>
-            <dd><span class="dato-pendiente">— MB</span></dd>
+            <dd>34.7 MB</dd>
           </div>
           <div>
             <dt>Versión de Android</dt>
@@ -198,24 +194,25 @@
         <div class="instrucciones">
           <h3>Instrucciones de instalación</h3>
           <ol>
-            <li><p class="relleno" aria-hidden="true"><span></span></p></li>
-            <li><p class="relleno" aria-hidden="true"><span></span></p></li>
-            <li><p class="relleno" aria-hidden="true"><span></span></p></li>
-            <li><p class="relleno" aria-hidden="true"><span class="corta"></span></p></li>
+            <li>Presiona "Descargar APK" y espera a que termine la descarga.</li>
+            <li>Abre el archivo desde las notificaciones o desde la carpeta Descargas.</li>
+            <li>Si Android te lo pide, permite instalar apps de origen desconocido.</li>
+            <li>Presiona "Instalar" y abre ScanDex.</li>
           </ol>
         </div>
 
         <!-- Agradecimiento al completar la descarga. -->
-        <div id="gracias" class="gracias">
-          <h3>Gracias por descargar</h3>
-          <p class="relleno" aria-hidden="true"><span></span><span class="corta"></span></p>
-        </div>
+        <dialog id="gracias" class="gracias">
+          <h3>¡Gracias por descargar ScanDex!</h3>
+          <p class="texto">Ahora tu Pokédex va contigo a todas partes. ¡Esperamos que la disfrutes tanto como nosotros disfrutamos creándola!</p>
+          <form method="dialog"><button class="boton-descarga">Cerrar</button></form>
+        </dialog>
       </div>
     </section>
 
     <footer class="pie">
-      <!-- Aviso de no afiliación con Nintendo, Game Freak, Creatures y The Pokémon Company (cuestiones legales)-->
-      <p class="relleno" aria-hidden="true"><span></span><span class="corta"></span></p>
+      <!-- Aviso de no afiliación (cuestiones legales) -->
+      <p class="pie-aviso">ScanDex no está afiliado ni respaldado por Nintendo, Game Freak, Creatures o The Pokémon Company. Pokémon y sus nombres son marcas de sus respectivos dueños.</p>
       <!-- Atribución obligatoria por usar el robot de Android en Desarrollo -->
       <p class="pie-atribucion">El robot de Android se reproduce o modifica a partir del trabajo generado y compartido por Google, y se usa conforme a lo descrito en la Licencia de Atribución de Creative Commons 3.0.</p>
     </footer>
