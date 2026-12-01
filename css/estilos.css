@@ -119,6 +119,23 @@ a {
   width: 60%;
 }
 
+/* ---------- Texto real (reemplaza a .relleno) ---------- */
+.texto {
+  max-width: 65ch;
+  margin-top: 1rem;
+  color: var(--texto-suave);
+}
+
+.texto + .texto {
+  margin-top: 0.75rem;
+}
+
+/* Párrafo de entrada bajo el título de una sección */
+.entrada {
+  font-size: 1.125rem;
+  color: var(--tinta);
+}
+
 /* Cajas con X que simulan imágenes pendientes */
 .marcador {
   display: grid;
