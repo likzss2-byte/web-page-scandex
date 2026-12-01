@@ -67,8 +67,11 @@
           <p class="texto">Esas referencias las generamos con scripts en Python. Reunimos más de 11,000 imágenes (arte oficial, cartas, sprites y fotos con licencia libre de figuras y peluches), las pasamos por el mismo modelo y guardamos en la app el resultado agrupado por Pokémon.</p>
           <p class="texto">Tus equipos, favoritos y registro de escaneos se guardan cifrados en tu propio teléfono.</p>
         </div>
-        <figure>
-          <div class="marcador" role="img" aria-label="Imagen pendiente: proceso de desarrollo"><span>Imagen: desarrollo</span></div>
+        <!-- Tecnologías: solo logos cuyas reglas de uso lo permiten (la atribución del robot va en el pie) -->
+        <figure class="tecnologias">
+          <img src="img/logos/kotlin.svg" width="48" height="48" loading="lazy" alt="Kotlin">
+          <img src="img/logos/android.svg" width="152" height="89" loading="lazy" alt="Android">
+          <span><img class="logo-python" src="img/logos/python.svg" width="111" height="135" loading="lazy" alt="Python"><sup>™</sup></span>
         </figure>
       </div>
 
@@ -96,9 +99,6 @@
     <section id="nosotros" class="seccion seccion-nosotros">
       <header class="nosotros-cabecera">
         <h2>Sobre nosotros</h2>
-        <figure>
-          <div class="marcador marcador-panorama" role="img" aria-label="Imagen pendiente: foto del equipo"><span>Imagen: el equipo</span></div>
-        </figure>
       </header>
 
       <!-- Motivación y objetivos a futuro -->
@@ -163,7 +163,7 @@
       <div class="descarga-contenido">
         <header>
           <h2>Descarga</h2>
-          <p class="relleno" aria-hidden="true"><span></span><span class="corta"></span></p>
+          <p class="texto">Descarga el APK de ScanDex desde esta página e instálalo directamente en tu teléfono Android.</p>
         </header>
 
         <!-- Se cambiara el href y se le tiene que agregar el atributo download -->
@@ -177,18 +177,22 @@
           </div>
           <div>
             <dt>Versión de Android</dt>
-            <dd><span class="dato-pendiente">Pendiente</span></dd>
+            <dd>7.0 o superior</dd>
           </div>
           <div>
             <dt>Versión de la app</dt>
-            <dd><span class="dato-pendiente">Pendiente</span></dd>
+            <dd>1.0</dd>
           </div>
         </dl>
 
         <!-- Requisitos e instalación -->
         <div class="requisitos">
           <h3>Requisitos</h3>
-          <p class="relleno" aria-hidden="true"><span></span><span></span><span class="corta"></span></p>
+          <ul class="texto">
+            <li>Un teléfono con Android 7.0 o superior.</li>
+            <li>Cámara: es la que usa ScanDex para escanear a los Pokémon.</li>
+            <li>Dar permiso de cámara a la app la primera vez que la abras.</li>
+          </ul>
         </div>
 
         <div class="instrucciones">
@@ -212,6 +216,8 @@
     <footer class="pie">
       <!-- Aviso de no afiliación con Nintendo, Game Freak, Creatures y The Pokémon Company (cuestiones legales)-->
       <p class="relleno" aria-hidden="true"><span></span><span class="corta"></span></p>
+      <!-- Atribución obligatoria por usar el robot de Android en Desarrollo -->
+      <p class="pie-atribucion">El robot de Android se reproduce o modifica a partir del trabajo generado y compartido por Google, y se usa conforme a lo descrito en la Licencia de Atribución de Creative Commons 3.0.</p>
     </footer>
 
   </main>

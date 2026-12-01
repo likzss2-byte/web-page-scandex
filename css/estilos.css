@@ -162,7 +162,6 @@ a {
 /* Variantes de proporción */
 .marcador-vertical { aspect-ratio: 3 / 4; }
 .marcador-ancho { aspect-ratio: 16 / 10; }
-.marcador-panorama { aspect-ratio: 21 / 9; }
 .marcador-video { aspect-ratio: 16 / 9; }
 .marcador-retrato { aspect-ratio: 1; border-radius: 50%; }
 .marcador-telefono { aspect-ratio: 9 / 17; border-radius: 2rem; }
@@ -258,6 +257,23 @@ main {
   gap: 2rem;
   align-items: center;
 }
+
+/* Tecnologías de Desarrollo: solo logos */
+.tecnologias {
+  align-self: stretch;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  background: var(--superficie);
+  border: 1px solid var(--linea);
+  border-radius: 0.75rem;
+}
+
+.tecnologias img { height: clamp(3rem, 9vw, 4.5rem); width: auto; }
+.tecnologias .logo-python { height: clamp(3.75rem, 11vw, 5.5rem); }
+.tecnologias span { display: flex; }
+.tecnologias sup { color: var(--texto-suave); }
 
 .aplicacion-imagen {
   max-width: 14rem;
@@ -459,6 +475,14 @@ main {
   color: var(--texto-suave);
 }
 
+/* Requisitos */
+.requisitos ul {
+  display: grid;
+  gap: 0.4rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
 /* Pasos de instalación */
 .instrucciones ol {
   display: grid;
@@ -495,6 +519,8 @@ main {
 .pie .relleno {
   margin-top: 0;
 }
+
+.pie-atribucion { margin-top: 1rem; font-size: 0.75rem; color: var(--texto-suave); }
 
 /* ---------- Responsive: tablet (≥768px) ---------- */
 
