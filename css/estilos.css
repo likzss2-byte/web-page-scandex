@@ -163,7 +163,7 @@ a {
 .marcador-vertical { aspect-ratio: 3 / 4; }
 .marcador-ancho { aspect-ratio: 16 / 10; }
 .marcador-video { aspect-ratio: 16 / 9; }
-.marcador-retrato { aspect-ratio: 1; border-radius: 50%; }
+.foto-miembro { width: 100%; height: auto; border-radius: 50%; border: 1px solid var(--linea); }
 .marcador-telefono { aspect-ratio: 9 / 17; border-radius: 2rem; }
 
 
