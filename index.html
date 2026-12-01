@@ -29,7 +29,7 @@
         <div>
           <h2>Sobre la aplicación</h2>
           <p class="texto entrada">ScanDex es una Pokédex para Android que funciona como la de la serie y los videojuegos: apuntas la cámara a un Pokémon y la app te dice cuál es y te muestra toda su información.</p>
-          <p class="texto">Además incluye una base de datos de la primera generacion y un creador de equipos para planear tus estrategias.</p>
+          <p class="texto">Además incluye una base de datos de la primera generación y un creador de equipos para planear tus estrategias.</p>
         </div>
         <figure class="aplicacion-imagen">
           <div class="marcador marcador-vertical" role="img" aria-label="Imagen pendiente: la app escaneando un peluche"><span>Imagen: la app escaneando</span></div>
@@ -39,20 +39,22 @@
       <!-- Interfaz inicial: demostracion de escaneo-->
       <div class="funciones">
         <article class="funcion funcion-principal">
-          <div class="marcador marcador-ancho" role="img" aria-label="Imagen pendiente: función de escaneo"><span>Imagen: escaneo</span></div>
+          <figure class="captura-telefono">
+            <img src="img/interfaz-camara.webp" width="540" height="1138" loading="lazy" alt="Pantalla de inicio de ScanDex: la vista de la cámara ocupa casi toda la pantalla dentro de un marco rojo; abajo, alrededor del botón azul para tomar la foto, están los accesos a Favorites, Item/ability, Teambuilder y Pokédex.">
+          </figure>
           <div>
             <h3>Escaneo</h3>
-            <p class="texto">Es la función principal y lo primero que ves al abrir la app: la cámara se activa de inmediato. Toma una foto de cualquier Pokémon (una imagen, un dibujo, un sprite, una carta o un peluche) y ScanDex lo reconoce y te lleva directo a su información.</p>
-            <p class="texto">Cada Pokémon que escaneas queda en tu registro personal con la foto que usaste, la fecha, la hora y la ubicación. Los que aún no encuentras aparecen como siluetas con «?», así que siempre hay un motivo para seguir escaneando en tu día a día.</p>
+            <p class="texto">Es la función principal y lo primero que ves al abrir la app: la cámara se activa de inmediato. Toma una foto de cualquier Pokémon de la primera generación (una imagen, un dibujo, un sprite, una carta o un peluche) y ScanDex lo reconoce y te lleva directo a su información.</p>
+            <p class="texto">Cada Pokémon que escaneas queda desbloqueado en tu Pokédex. Los que aún no encuentras aparecen como siluetas negras sin nombre, así que siempre hay un motivo para seguir escaneando en tu día a día.</p>
           </div>
         </article>
         <article class="funcion">
           <h3>Creación de equipos</h3>
-          <p class="texto">Arma equipos de hasta 6 Pokémon, ponles nombre y elige los movimientos, habilidades y estadísticas de cada uno. ScanDex te muestra las estadísticas totales del equipo y sus debilidades y resistencias.</p>
+          <p class="texto">Arma equipos de hasta 6 Pokémon y ponles nombre. ScanDex suma las estadísticas base de todo el equipo y te muestra sus 3 principales debilidades y los tipos contra los que tiene más ventaja.</p>
         </article>
         <article class="funcion">
-          <h3>Base de datos de todo Pokémon</h3>
-          <p class="texto">Consulta a todos los Pokémon con su tipo, habilidades, estadísticas, debilidades, línea evolutiva, movimientos, peso, altura y en qué juegos aparecen. Fíltralos por generación, tipo o juego, guarda tus favoritos y explora también los objetos, movimientos y habilidades.</p>
+          <h3>Base de datos de la primera generación</h3>
+          <p class="texto">Consulta a los 151 Pokémon de la primera generación con su tipo, habilidades, estadísticas base, debilidades, fortalezas y resistencias, línea evolutiva, movimientos, peso y altura. Guarda tus favoritos para buscarlos y filtrarlos por tipo, y explora también los objetos y habilidades.</p>
         </article>
       </div>
 
@@ -60,7 +62,10 @@
       <div class="desarrollo">
         <div>
           <h3>Desarrollo</h3>
-          <p class="relleno" aria-hidden="true"><span></span><span></span><span></span><span></span><span class="corta"></span></p>
+          <p class="texto">ScanDex está hecha en Kotlin con Android Studio. La cámara funciona con CameraX y toda la información de los Pokémon (tipos, estadísticas, habilidades, evoluciones y movimientos) viene de PokéAPI y se guarda en el teléfono.</p>
+          <p class="texto">El reconocimiento ocurre dentro del teléfono, sin enviar la foto a ningún servidor: un modelo de inteligencia artificial (MobileCLIP2 en formato TensorFlow Lite) convierte la foto en un vector y lo compara con las referencias de los 151 Pokémon de la primera generación.</p>
+          <p class="texto">Esas referencias las generamos con scripts en Python. Reunimos más de 11,000 imágenes (arte oficial, cartas, sprites y fotos con licencia libre de figuras y peluches), las pasamos por el mismo modelo y guardamos en la app el resultado agrupado por Pokémon.</p>
+          <p class="texto">Tus equipos, favoritos y registro de escaneos se guardan cifrados en tu propio teléfono.</p>
         </div>
         <figure>
           <div class="marcador" role="img" aria-label="Imagen pendiente: proceso de desarrollo"><span>Imagen: desarrollo</span></div>
@@ -73,13 +78,13 @@
         <ul class="videos">
           <li>
             <a href="https://www.youtube.com/watch?v=k5cQ_2DNEOU" target="_blank" rel="noopener">
-              <span class="marcador marcador-video" aria-hidden="true"><span>Miniatura del video</span></span>
+              <img class="video-miniatura" src="img/video-pokedex-real.webp" width="640" height="360" loading="lazy" alt="">
               <span class="video-titulo">I made a real working Pokedex</span>
             </a>
           </li>
           <li>
             <a href="https://www.youtube.com/watch?v=wVcerPofkE0&amp;t=130s" target="_blank" rel="noopener">
-              <span class="marcador marcador-video" aria-hidden="true"><span>Miniatura del video</span></span>
+              <img class="video-miniatura" src="img/video-primera-pokedex.webp" width="640" height="360" loading="lazy" alt="">
               <span class="video-titulo">I built the world's first real, working Pokédex</span>
             </a>
           </li>

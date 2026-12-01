@@ -282,6 +282,26 @@ main {
   border-top: 0;
 }
 
+/* Capturas reales de la app */
+.captura-telefono {
+  max-width: 14rem;
+  width: 100%;
+  justify-self: center;
+}
+
+.captura-telefono img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--linea);
+  background: var(--superficie);
+}
+
+.captura-telefono img {
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgb(28 28 38 / 0.12);
+}
+
 .funcion-principal h3 {
   font-size: clamp(1.75rem, 3.5vw, 2.25rem);
 }
@@ -308,6 +328,16 @@ main {
 
 .video-titulo {
   font-weight: 600;
+}
+
+.video-miniatura {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--linea);
+  border-radius: 0.75rem;
 }
 
 /* ---------- Sección: Sobre nosotros ---------- */
@@ -493,7 +523,8 @@ main {
 
   .funcion-principal {
     grid-column: 1 / -1;
-    grid-template-columns: 1.3fr 1fr;
+    grid-template-columns: minmax(10rem, 15rem) 1fr;
+    gap: clamp(2rem, 5vw, 4rem);
     align-items: center;
   }
 
