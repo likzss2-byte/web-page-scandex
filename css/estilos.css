@@ -17,9 +17,6 @@
   --relleno: #d3d3db;
 
   --fuente-base: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --fuente-aplicacion: var(--fuente-base);
-  --fuente-nosotros: Georgia, "Times New Roman", serif;
-  --fuente-descarga: "Trebuchet MS", "Gill Sans", sans-serif;
 
   --ancho-aside: 15rem;
   --espacio-seccion: clamp(4rem, 9vw, 7.5rem);
@@ -36,7 +33,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 7rem;
+  scroll-padding-top: 4.5rem;
   accent-color: var(--azul);
 }
 
@@ -175,12 +172,20 @@ a {
   display: flex;
   align-items: center;
   gap: 1rem;
+  justify-content: space-between;
   padding: 0.75rem var(--margen);
   background: var(--superficie);
   border-bottom: 1px solid var(--linea);
 }
 
+.marca img {
+  border-radius: 0.5rem;
+}
+
 .marca {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   font-weight: 800;
   font-size: 1.25rem;
   color: var(--tinta);
@@ -192,14 +197,28 @@ a {
   row-gap: 0.25rem;
 }
 
+.menu-boton {
+  padding: 0 0.5rem;
+  font-size: 1.5rem;
+  background: none;
+  border: 0;
+  color: var(--tinta);
+  cursor: pointer;
+}
+
+/* En móvil el menú se oculta hasta tocar ☰ */
 .navegacion nav {
-  flex: 1 1 auto;
+  display: none;
+  flex-basis: 100%;
+}
+
+.navegacion.abierta nav {
+  display: block;
 }
 
 .navegacion ul {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  flex-direction: column;
   gap: 0.25rem;
   padding: 0;
   list-style: none;
@@ -243,10 +262,6 @@ main {
 
 .seccion > * + * {
   margin-top: clamp(3rem, 6vw, 5rem);
-}
-
-.seccion-aplicacion {
-  font-family: var(--fuente-aplicacion);
 }
 
 /* ---------- Sección: Sobre la aplicación ---------- */
@@ -360,7 +375,6 @@ main {
 
 /* ---------- Sección: Sobre nosotros ---------- */
 .seccion-nosotros {
-  font-family: var(--fuente-nosotros);
   background: var(--superficie);
 }
 
@@ -409,7 +423,6 @@ main {
 .seccion-descarga {
   display: grid;
   gap: 3rem;
-  font-family: var(--fuente-descarga);
 }
 
 .seccion-descarga > * + * {
@@ -516,11 +529,17 @@ main {
 /* ---------- Responsive: tablet (≥768px) ---------- */
 
 @media (min-width: 48rem) {
-  html {
-    scroll-padding-top: 4.5rem;
+  .menu-boton {
+    display: none;
+  }
+
+  .navegacion nav {
+    display: block;
+    flex: 1 1 auto;
   }
 
   .navegacion ul {
+    flex-direction: row;
     justify-content: flex-end;
   }
 
