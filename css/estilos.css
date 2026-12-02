@@ -256,7 +256,8 @@ main {
 }
 
 .seccion {
-  padding: var(--espacio-seccion) var(--margen);
+  /* En pantallas anchas el contenido no pasa de 72rem y queda centrado */
+  padding: var(--espacio-seccion) max(var(--margen), (100% - 72rem) / 2);
   border-bottom: 1px solid var(--linea);
 }
 
@@ -519,7 +520,7 @@ main {
 
 /* Pie: aviso de no afiliación */
 .pie {
-  padding: 2.5rem var(--margen);
+  padding: 2.5rem max(var(--margen), (100% - 72rem) / 2);
 }
 
 .pie-aviso { font-size: 0.875rem; color: var(--texto-suave); }
@@ -581,7 +582,7 @@ main {
   }
 
   .equipo {
-    grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+    grid-template-columns: 1fr 1fr;
   }
 }
 
